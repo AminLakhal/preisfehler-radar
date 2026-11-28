@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T13:43:22.717883+00:00",
+ "updated": "2026-11-28T21:21:14.964620+00:00",
  "deals": [
   {
    "id": "https://www.mydealz.de/deals/preisfehler-gutscheinfehler-peepo-pepe-kuscheltier-anhanger-gratis-dazu-statt-20-rabatt-im-bundle-fur-1619eur-2884345",
@@ -359,36 +359,6 @@
    "image": "https://static.mydealz.de/threads/raw/Kr06z/2871914_1/re/150x150/qt/55/2871914_1.jpg",
    "published": "2026-11-15T15:48:27+00:00",
    "source": "mydealz Neu",
-   "notified": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/kaufland-marktplatzpreisfehler-jabra-evolve3-75-uc-headset-on-ear-bluetooth-2871301",
-   "title": "[Kaufland-Marktplatz]Jabra Evolve3 75 UC - Headset - On-Ear - Bluetooth",
-   "url": "https://www.mydealz.de/deals/kaufland-marktplatzpreisfehler-jabra-evolve3-75-uc-headset-on-ear-bluetooth-2871301",
-   "outlink": null,
-   "merchant": "Kaufland",
-   "amazon": false,
-   "price": 105.69,
-   "price_text": "105,69€",
-   "category": "Elektronik",
-   "image": "https://static.mydealz.de/threads/raw/oLl0U/2871301_1/re/150x150/qt/55/2871301_1.jpg",
-   "published": "2026-11-14T14:03:30+00:00",
-   "source": "mydealz Neu",
-   "notified": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/preisfehler-pietrapura-mandus-primitivo-di-manduria-dop-rotwein-italien-trocken-1-x-075-l-packung-mit-6-prime-2868351",
-   "title": "Preisfehler! PietraPura Mandus Primitivo di Manduria DOP Rotwein Italien trocken (1 x 0.75 l) (Packung mit 6) PRIME",
-   "url": "https://www.mydealz.de/deals/preisfehler-pietrapura-mandus-primitivo-di-manduria-dop-rotwein-italien-trocken-1-x-075-l-packung-mit-6-prime-2868351",
-   "outlink": null,
-   "merchant": "Amazon",
-   "amazon": true,
-   "price": 25.17,
-   "price_text": "25,17€",
-   "category": "Lebensmittel & Haushalt",
-   "image": "https://static.mydealz.de/threads/raw/uSANi/2868351_1/re/150x150/qt/55/2868351_1.jpg",
-   "published": "2026-11-14T13:45:36+00:00",
-   "source": "mydealz Preisfehler",
    "notified": false
   }
  ]
