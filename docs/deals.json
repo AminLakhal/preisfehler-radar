@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:31:33.464733+00:00",
+ "updated": "2026-11-29T18:49:41.213146+00:00",
  "deals": [
   {
    "id": "https://www.mydealz.de/deals/preisfehler-tommy-jeans-damen-jeans-hose-nora-stretch-2885275",
@@ -359,21 +359,6 @@
    "image": "https://static.mydealz.de/threads/raw/63jfe/2872079_1/re/150x150/qt/55/2872079_1.jpg",
    "published": "2026-11-15T21:35:06+00:00",
    "source": "mydealz Preisfehler",
-   "notified": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/puppenschloss-puppenhaus-vertbaudet-cb-2871914",
-   "title": "Puppenschloss / Puppenhaus Vertbaudet - CB",
-   "url": "https://www.mydealz.de/deals/puppenschloss-puppenhaus-vertbaudet-cb-2871914",
-   "outlink": null,
-   "merchant": "Vertbaudet",
-   "amazon": false,
-   "price": 114.11,
-   "price_text": "114,11€",
-   "category": "Family & Kids",
-   "image": "https://static.mydealz.de/threads/raw/Kr06z/2871914_1/re/150x150/qt/55/2871914_1.jpg",
-   "published": "2026-11-15T15:48:27+00:00",
-   "source": "mydealz Neu",
    "notified": false
   }
  ]
