@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-04T07:13:35.406720+00:00",
+ "updated": "2026-12-04T15:55:56.885281+00:00",
  "deals": [
+  {
+   "id": "https://www.mydealz.de/deals/preisfehler-020eur-690eur-versand-spax-montagekoffer-l-boxx-mini-700-wirox-schrauben-set-senkkopf-t20-2889115",
+   "title": "Preisfehler 0,20€ + 6,90€ Versand - SPAX Montagekoffer L-Boxx Mini - 700 Wirox Schrauben Set, Senkkopf, T20",
+   "url": "https://www.mydealz.de/deals/preisfehler-020eur-690eur-versand-spax-montagekoffer-l-boxx-mini-700-wirox-schrauben-set-senkkopf-t20-2889115",
+   "outlink": null,
+   "merchant": "Amazon",
+   "amazon": true,
+   "price": 7.1,
+   "price_text": "7,10€",
+   "category": "Garten & Baumarkt",
+   "image": "https://static.mydealz.de/threads/raw/lBfRb/2889115_1/re/150x150/qt/55/2889115_1.jpg",
+   "published": "2026-12-04T14:11:54+00:00",
+   "source": "mydealz Preisfehler",
+   "notified": false
+  },
   {
    "id": "https://www.mydealz.de/deals/gutscheinfehler-preisfehler-bei-rebuy-15eur-rabatt-aber-35eur-statt-15-20eur-rabatt-ab-55eur-nur-bucher-kostenloser-versand-2888770",
    "title": "Gutscheinfehler / Preisfehler bei Rebuy 15€ Rabatt ab 35€ statt 15% / 20€ Rabatt ab 55€ - nur Bücher! - Kostenloser Versand",
@@ -329,21 +344,6 @@
    "image": "https://static.mydealz.de/threads/raw/2iQCb/2877631_1/re/150x150/qt/55/2877631_1.jpg",
    "published": "2026-11-20T23:15:27+00:00",
    "source": "mydealz Neu",
-   "notified": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/preisfehler-calmwaters-acryl-premium-badewanne-komplettset-190x90-cm-fur-6999eur-bauhaus-2876754",
-   "title": "Preisfehler: Calmwaters Acryl Premium Badewanne Komplettset 190x90 cm für 69,99€ (Bauhaus)",
-   "url": "https://www.mydealz.de/deals/preisfehler-calmwaters-acryl-premium-badewanne-komplettset-190x90-cm-fur-6999eur-bauhaus-2876754",
-   "outlink": null,
-   "merchant": "BAUHAUS",
-   "amazon": false,
-   "price": 69.99,
-   "price_text": "69,99€",
-   "category": "Garten & Baumarkt",
-   "image": "https://static.mydealz.de/threads/raw/bx3Qb/2876754_1/re/150x150/qt/55/2876754_1.jpg",
-   "published": "2026-11-20T07:34:45+00:00",
-   "source": "mydealz Preisfehler",
    "notified": false
   }
  ]
