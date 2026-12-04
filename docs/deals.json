@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-03T10:31:42.917919+00:00",
+ "updated": "2026-12-04T07:13:35.406720+00:00",
  "deals": [
+  {
+   "id": "https://www.mydealz.de/deals/gutscheinfehler-preisfehler-bei-rebuy-15eur-rabatt-aber-35eur-statt-15-20eur-rabatt-ab-55eur-nur-bucher-kostenloser-versand-2888770",
+   "title": "Gutscheinfehler / Preisfehler bei Rebuy 15€ Rabatt ab 35€ statt 15% / 20€ Rabatt ab 55€ - nur Bücher! - Kostenloser Versand",
+   "url": "https://www.mydealz.de/deals/gutscheinfehler-preisfehler-bei-rebuy-15eur-rabatt-aber-35eur-statt-15-20eur-rabatt-ab-55eur-nur-bucher-kostenloser-versand-2888770",
+   "outlink": null,
+   "merchant": "reBuy",
+   "amazon": false,
+   "price": 20.0,
+   "price_text": "20€",
+   "category": "Kultur & Freizeit",
+   "image": "https://static.mydealz.de/threads/raw/kNf9c/2888770_1/re/150x150/qt/55/2888770_1.jpg",
+   "published": "2026-12-04T02:32:26+00:00",
+   "source": "mydealz Preisfehler",
+   "notified": false
+  },
+  {
+   "id": "https://www.preisjaeger.at/deals/billa-xmas-leberkase-mozzarella-schwarzem-truffel-und-pilzen-preisfehler-evtl-alle-filialen-373922",
+   "title": "Billa - XMAS-Leberkäse Mozzarella, Schwarzem Trüffel und Pilzen - Preisfehler evtl. alle Filialen?",
+   "url": "https://www.preisjaeger.at/deals/billa-xmas-leberkase-mozzarella-schwarzem-truffel-und-pilzen-preisfehler-evtl-alle-filialen-373922",
+   "outlink": null,
+   "merchant": "BILLA",
+   "amazon": false,
+   "price": 1.19,
+   "price_text": "1,19€",
+   "category": "Lebensmittel & Haushalt",
+   "image": "https://static.preisjaeger.at/threads/raw/iSUXY/373922_1/re/150x150/qt/55/373922_1.jpg",
+   "published": "2026-12-03T13:52:48+00:00",
+   "source": "Preisjäger Neu",
+   "notified": false
+  },
   {
    "id": "https://www.mydealz.de/deals/preisfehler-suncraft-senzo-finest-kochmesser-zb-04-21cm-spg-strix-made-in-japan-2887491",
    "title": "[Preisfehler] Japanisches Kochmesser | 21cm",
@@ -314,36 +344,6 @@
    "image": "https://static.mydealz.de/threads/raw/bx3Qb/2876754_1/re/150x150/qt/55/2876754_1.jpg",
    "published": "2026-11-20T07:34:45+00:00",
    "source": "mydealz Preisfehler",
-   "notified": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/preisfehler-butlers-geschirr-set-atlantis-12-tlg-beige-fur-1398eur-xxxlutz-2876589",
-   "title": "Preisfehler: Butlers Geschirr-Set Atlantis (12-tlg.) Beige für 13,98€ (XXXLutz/Kaufland)",
-   "url": "https://www.mydealz.de/deals/preisfehler-butlers-geschirr-set-atlantis-12-tlg-beige-fur-1398eur-xxxlutz-2876589",
-   "outlink": null,
-   "merchant": "Kaufland",
-   "amazon": false,
-   "price": 13.98,
-   "price_text": "13,98€",
-   "category": "Home & Living",
-   "image": "https://static.mydealz.de/threads/raw/0MD6n/2876589_1/re/150x150/qt/55/2876589_1.jpg",
-   "published": "2026-11-20T00:28:27+00:00",
-   "source": "mydealz Preisfehler",
-   "notified": false
-  },
-  {
-   "id": "https://www.preisjaeger.at/deals/preisfehler-arc-pulse-aluminium-schutzrahmen-fur-iphone-18-pro-max-und-17-pro-max-mattschwarz-nur-18g-372902",
-   "title": "(Listenfehler) Arc Pulse Aluminium-Schutzrahmen für iPhone 18 Pro Max und 17 Pro Max (Mattschwarz, nur 18g)",
-   "url": "https://www.preisjaeger.at/deals/preisfehler-arc-pulse-aluminium-schutzrahmen-fur-iphone-18-pro-max-und-17-pro-max-mattschwarz-nur-18g-372902",
-   "outlink": null,
-   "merchant": "alza",
-   "amazon": false,
-   "price": 64.9,
-   "price_text": "64,90€",
-   "category": "Elektronik",
-   "image": "https://static.preisjaeger.at/threads/raw/JxDIP/372902_1/re/150x150/qt/55/372902_1.jpg",
-   "published": "2026-11-19T14:22:47+00:00",
-   "source": "Preisjäger Neu",
    "notified": false
   }
  ]
