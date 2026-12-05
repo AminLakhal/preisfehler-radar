@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:53:34.336556+00:00",
+ "updated": "2026-12-05T12:42:12.330210+00:00",
  "deals": [
   {
    "id": "https://www.mydealz.de/deals/preisfehler-020eur-690eur-versand-spax-montagekoffer-l-boxx-mini-700-wirox-schrauben-set-senkkopf-t20-2889115",
@@ -313,21 +313,6 @@
    "category": "Kultur & Freizeit",
    "image": "https://static.mydealz.de/threads/raw/wBv5B/2878753_1/re/150x150/qt/55/2878753_1.jpg",
    "published": "2026-11-22T15:42:39+00:00",
-   "source": "mydealz Preisfehler",
-   "notified": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/mcdonalds-preisfehler-in-der-app-2877876",
-   "title": "[Lokal] McDonalds Preisfehler in der App",
-   "url": "https://www.mydealz.de/deals/mcdonalds-preisfehler-in-der-app-2877876",
-   "outlink": null,
-   "merchant": "McDonald's",
-   "amazon": false,
-   "price": null,
-   "price_text": "",
-   "category": "Dienstleistungen & Verträge",
-   "image": "https://static.mydealz.de/threads/raw/rzyqU/2877876_1/re/150x150/qt/55/2877876_1.jpg",
-   "published": "2026-11-21T11:05:37+00:00",
    "source": "mydealz Preisfehler",
    "notified": false
   }
