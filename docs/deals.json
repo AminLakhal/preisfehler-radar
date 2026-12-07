@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-06T18:15:48.298572+00:00",
+ "updated": "2026-12-07T00:14:38.916637+00:00",
  "deals": [
+  {
+   "id": "https://www.mydealz.de/deals/scooper-energy-1x-spicy-cherry-xtra-strong-2890399",
+   "title": "Preisfehler - SCOOPER Energy 1x Spicy Cherry Xtra Strong",
+   "url": "https://www.mydealz.de/deals/scooper-energy-1x-spicy-cherry-xtra-strong-2890399",
+   "outlink": null,
+   "merchant": "Amazon",
+   "amazon": true,
+   "price": 7.79,
+   "price_text": "7,79€",
+   "category": "Lebensmittel & Haushalt",
+   "image": "https://static.mydealz.de/threads/raw/4GIlz/2890399_1/re/150x150/qt/55/2890399_1.jpg",
+   "published": "2026-12-06T19:08:04+00:00",
+   "source": "mydealz Preisfehler",
+   "notified": false
+  },
   {
    "id": "https://www.mydealz.de/deals/preisfehler-020eur-690eur-versand-spax-montagekoffer-l-boxx-mini-700-wirox-schrauben-set-senkkopf-t20-2889115",
    "title": "Preisfehler 0,20€ + 6,90€ Versand - SPAX Montagekoffer L-Boxx Mini - 700 Wirox Schrauben Set, Senkkopf, T20",
@@ -283,21 +298,6 @@
    "category": "Home & Living",
    "image": "https://static.mydealz.de/threads/raw/SO1YB/2879438_1/re/150x150/qt/55/2879438_1.jpg",
    "published": "2026-11-23T11:16:06+00:00",
-   "source": "mydealz Preisfehler",
-   "notified": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/preisfehler-clever-tonies-ab-001-eur-im-offiziellen-tonies-shop-bei-tiktok-90-coupon-personalisierter-neukunden-2878857",
-   "title": "Preisfehler Clever Tonies ab 0,01 € im offiziellen Tonies Shop bei TikTok – 90 % Coupon personalisierter Neukunden",
-   "url": "https://www.mydealz.de/deals/preisfehler-clever-tonies-ab-001-eur-im-offiziellen-tonies-shop-bei-tiktok-90-coupon-personalisierter-neukunden-2878857",
-   "outlink": null,
-   "merchant": "TikTok",
-   "amazon": false,
-   "price": 0.01,
-   "price_text": "0,01€",
-   "category": "Family & Kids",
-   "image": "https://static.mydealz.de/threads/raw/1x4LT/2878857_1/re/150x150/qt/55/2878857_1.jpg",
-   "published": "2026-11-22T18:38:35+00:00",
    "source": "mydealz Preisfehler",
    "notified": false
   }
