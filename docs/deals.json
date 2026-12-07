@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-07T08:09:46.848056+00:00",
+ "updated": "2026-12-07T21:48:16.062711+00:00",
  "deals": [
+  {
+   "id": "https://www.mydealz.de/deals/amazon-prime-tragbarer-fleckenreiniger-und-staubsauger-preisfehler-verkaufversand-durch-amazon-2891145",
+   "title": "Amazon Prime - Tragbarer Fleckenreiniger und Staubsauger (Preisfehler) (Versender / Verkäufer = Amazon)",
+   "url": "https://www.mydealz.de/deals/amazon-prime-tragbarer-fleckenreiniger-und-staubsauger-preisfehler-verkaufversand-durch-amazon-2891145",
+   "outlink": null,
+   "merchant": "Amazon",
+   "amazon": true,
+   "price": 36.47,
+   "price_text": "36,47€",
+   "category": "Home & Living",
+   "image": "https://static.mydealz.de/threads/raw/w710z/2891145_1/re/150x150/qt/55/2891145_1.jpg",
+   "published": "2026-12-07T19:40:03+00:00",
+   "source": "mydealz Preisfehler",
+   "notified": false
+  },
   {
    "id": "https://www.mydealz.de/deals/scooper-energy-1x-spicy-cherry-xtra-strong-2890399",
    "title": "Preisfehler - SCOOPER Energy 1x Spicy Cherry Xtra Strong",
@@ -268,36 +283,6 @@
    "category": "Elektronik",
    "image": "https://static.mydealz.de/threads/raw/KjiVK/2880083_1/re/150x150/qt/55/2880083_1.jpg",
    "published": "2026-11-23T23:06:18+00:00",
-   "source": "mydealz Preisfehler",
-   "notified": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/razer-kraken-v4-vmtl-preisfehler-nur-markt-hoyerswerda-2880038",
-   "title": "Razer Kraken V4 (vmtl. Preisfehler nur Markt Hoyerswerda)",
-   "url": "https://www.mydealz.de/deals/razer-kraken-v4-vmtl-preisfehler-nur-markt-hoyerswerda-2880038",
-   "outlink": null,
-   "merchant": "expert",
-   "amazon": false,
-   "price": 61.98,
-   "price_text": "61,98€",
-   "category": "Gaming",
-   "image": "https://static.mydealz.de/threads/raw/f56NL/2880038_1/re/150x150/qt/55/2880038_1.jpg",
-   "published": "2026-11-23T21:32:14+00:00",
-   "source": "mydealz Preisfehler",
-   "notified": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/stolzle-lausitz-champagnerglas-preisfehler-2879438",
-   "title": "Stölzle Lausitz Champagnerglas Preisfehler",
-   "url": "https://www.mydealz.de/deals/stolzle-lausitz-champagnerglas-preisfehler-2879438",
-   "outlink": null,
-   "merchant": "",
-   "amazon": false,
-   "price": 5.9,
-   "price_text": "5,90€",
-   "category": "Home & Living",
-   "image": "https://static.mydealz.de/threads/raw/SO1YB/2879438_1/re/150x150/qt/55/2879438_1.jpg",
-   "published": "2026-11-23T11:16:06+00:00",
    "source": "mydealz Preisfehler",
    "notified": false
   }
