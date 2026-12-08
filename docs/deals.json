@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-08T07:18:14.615643+00:00",
+ "updated": "2026-12-08T19:35:23.045625+00:00",
  "deals": [
+  {
+   "id": "https://www.mydealz.de/deals/amazon-prime-bacardi-pina-colada-rtd-cocktail-in-der-dose-10-vol-12-x-33-cl-preisfehler-pfandfehler-effektiv-578eur-2891522",
+   "title": "[Amazon Prime] BACARDÍ Pina Colada RTD Cocktail in der Dose, 10 Vol.-%, 12 x 33 cl Preisfehler + Pfandfehler, effektiv 5,78€",
+   "url": "https://www.mydealz.de/deals/amazon-prime-bacardi-pina-colada-rtd-cocktail-in-der-dose-10-vol-12-x-33-cl-preisfehler-pfandfehler-effektiv-578eur-2891522",
+   "outlink": null,
+   "merchant": "Amazon",
+   "amazon": true,
+   "price": 5.78,
+   "price_text": "5,78€",
+   "category": "Lebensmittel & Haushalt",
+   "image": "https://static.mydealz.de/threads/raw/RUFXm/2891522_1/re/150x150/qt/55/2891522_1.jpg",
+   "published": "2026-12-08T12:40:09+00:00",
+   "source": "mydealz Preisfehler",
+   "notified": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/preisfehler-ihr-bekommt-6-stuck-zu-dem-preis-von-einem-mit-spar-abo-noch-gunstiger-2891476",
+   "title": "Preisfehler: Ihr bekommt 6 Stück zu dem Preis von einem. Mit Spar-Abo noch günstiger.",
+   "url": "https://www.mydealz.de/deals/preisfehler-ihr-bekommt-6-stuck-zu-dem-preis-von-einem-mit-spar-abo-noch-gunstiger-2891476",
+   "outlink": null,
+   "merchant": "Amazon",
+   "amazon": true,
+   "price": 2.95,
+   "price_text": "2,95€",
+   "category": "Beauty & Gesundheit",
+   "image": "https://static.mydealz.de/threads/raw/tV8lx/2891476_1/re/150x150/qt/55/2891476_1.jpg",
+   "published": "2026-12-08T11:41:42+00:00",
+   "source": "mydealz Preisfehler",
+   "notified": false
+  },
   {
    "id": "https://www.mydealz.de/deals/amazon-prime-tragbarer-fleckenreiniger-und-staubsauger-preisfehler-verkaufversand-durch-amazon-2891145",
    "title": "Amazon Prime - Tragbarer Fleckenreiniger und Staubsauger (Preisfehler) (Versender / Verkäufer = Amazon)",
