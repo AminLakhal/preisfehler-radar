@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:35:23.045625+00:00",
+ "updated": "2026-12-09T04:17:14.085180+00:00",
  "deals": [
   {
    "id": "https://www.mydealz.de/deals/amazon-prime-bacardi-pina-colada-rtd-cocktail-in-der-dose-10-vol-12-x-33-cl-preisfehler-pfandfehler-effektiv-578eur-2891522",
@@ -284,21 +284,6 @@
    "image": "https://static.mydealz.de/threads/raw/hBi6X/2881751_1/re/150x150/qt/55/2881751_1.jpg",
    "published": "2026-11-25T18:33:24+00:00",
    "source": "mydealz Preisfehler",
-   "notified": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/das-boot-the-directors-cut-184eur-das-boot-komplette-serie-1985-239eur-hd-digital-amazon-video-2881071",
-   "title": "Das Boot - The Director`s Cut ~ 1,84€ / Das Boot - komplette Serie (1985) ~ 2,39€ | HD digital | Amazon Video",
-   "url": "https://www.mydealz.de/deals/das-boot-the-directors-cut-184eur-das-boot-komplette-serie-1985-239eur-hd-digital-amazon-video-2881071",
-   "outlink": null,
-   "merchant": "Amazon Prime Video",
-   "amazon": true,
-   "price": 1.84,
-   "price_text": "1,84€",
-   "category": "Kultur & Freizeit",
-   "image": "https://static.mydealz.de/threads/raw/zUZB3/2881071_1/re/150x150/qt/55/2881071_1.jpg",
-   "published": "2026-11-25T01:52:16+00:00",
-   "source": "mydealz Neu",
    "notified": false
   }
  ]
