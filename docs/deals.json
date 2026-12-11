@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:14:57.835102+00:00",
+ "updated": "2026-12-11T15:06:16.481568+00:00",
  "deals": [
   {
    "id": "https://www.mydealz.de/deals/preisfehler-lokal-super-e10-in-greven-157-eur-2892981?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-lokal-super-e10-in-greven-157-eur-2892981",
@@ -464,36 +464,6 @@
    "image": "https://static.preisjaeger.at/threads/raw/0sh30/373614_1/re/150x150/qt/55/373614_1.jpg",
    "published": "2026-11-27T15:38:46+00:00",
    "source": "Preisjäger Neu",
-   "notified": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/preisfehler-black-friday-rabattberechnung-jd-onlineshop-2883141",
-   "title": "[Preisfehler] Rabattberechnung Black Friday JD Onlineshop",
-   "url": "https://www.mydealz.de/deals/preisfehler-black-friday-rabattberechnung-jd-onlineshop-2883141",
-   "outlink": null,
-   "merchant": "JD Sports",
-   "amazon": false,
-   "price": null,
-   "price_text": "",
-   "category": "Fashion & Accessoires",
-   "image": "https://static.mydealz.de/threads/raw/liZQd/2883141_1/re/150x150/qt/55/2883141_1.jpg",
-   "published": "2026-11-27T01:30:38+00:00",
-   "source": "mydealz Preisfehler",
-   "notified": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/preisfehler-black-friday-rabattberechnung-jd-onlineshop-2883141?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-black-friday-rabattberechnung-jd-onlineshop-2883141",
-   "title": "[Preisfehler] Rabattberechnung Black Friday JD Onlineshop",
-   "url": "https://www.mydealz.de/deals/preisfehler-black-friday-rabattberechnung-jd-onlineshop-2883141?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-black-friday-rabattberechnung-jd-onlineshop-2883141",
-   "outlink": null,
-   "merchant": "JD Sports",
-   "amazon": false,
-   "price": null,
-   "price_text": "",
-   "category": "Fashion & Accessoires",
-   "image": "https://static.mydealz.de/threads/raw/liZQd/2883141_1/re/150x150/qt/55/2883141_1.jpg",
-   "published": "2026-11-27T01:30:38+00:00",
-   "source": "mydealz Preisfehler",
    "notified": false
   }
  ]
