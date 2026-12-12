@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-11T15:06:16.481568+00:00",
+ "updated": "2026-12-12T07:37:48.694066+00:00",
  "deals": [
+  {
+   "id": "https://www.mydealz.de/deals/preisfehler-flinkwolt-coca-cola-zero-sugar-6x330ml-2893846?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-flinkwolt-coca-cola-zero-sugar-6x330ml-2893846",
+   "title": "(Preisfehler) Flink/Wolt - Coca Cola Zero Sugar 6x330ml",
+   "url": "https://www.mydealz.de/deals/preisfehler-flinkwolt-coca-cola-zero-sugar-6x330ml-2893846?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-flinkwolt-coca-cola-zero-sugar-6x330ml-2893846",
+   "outlink": null,
+   "merchant": "",
+   "amazon": false,
+   "price": 1.39,
+   "price_text": "1,39€",
+   "category": "Dienstleistungen & Verträge",
+   "image": "https://static.mydealz.de/threads/raw/ERIbW/2893846_1/re/150x150/qt/55/2893846_1.jpg",
+   "published": "2026-12-11T20:53:52+00:00",
+   "source": "mydealz Preisfehler",
+   "notified": false
+  },
   {
    "id": "https://www.mydealz.de/deals/preisfehler-lokal-super-e10-in-greven-157-eur-2892981?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-lokal-super-e10-in-greven-157-eur-2892981",
    "title": "Preisfehler, Lokal: Super E10 in Greven 1,57 €",
@@ -419,51 +434,6 @@
    "image": "https://static.mydealz.de/threads/raw/t1cqe/2885275_1/re/150x150/qt/55/2885275_1.jpg",
    "published": "2026-11-29T10:20:07+00:00",
    "source": "mydealz Preisfehler",
-   "notified": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/preisfehler-gutscheinfehler-peepo-pepe-kuscheltier-anhanger-gratis-dazu-statt-20-rabatt-im-bundle-fur-1619eur-2884345",
-   "title": "[Preisfehler / Gutscheinfehler ?] Peepo / Pepe Kuscheltier + Anhänger gratis dazu (statt 20% Rabatt im Bundle) für 16,19€",
-   "url": "https://www.mydealz.de/deals/preisfehler-gutscheinfehler-peepo-pepe-kuscheltier-anhanger-gratis-dazu-statt-20-rabatt-im-bundle-fur-1619eur-2884345",
-   "outlink": null,
-   "merchant": "",
-   "amazon": false,
-   "price": 22.68,
-   "price_text": "22,68€",
-   "category": "Family & Kids",
-   "image": "https://static.mydealz.de/threads/raw/ks6dq/2884345_1/re/150x150/qt/55/2884345_1.jpg",
-   "published": "2026-11-27T21:08:23+00:00",
-   "source": "mydealz Preisfehler",
-   "notified": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/preisfehler-gutscheinfehler-peepo-pepe-kuscheltier-anhanger-gratis-dazu-statt-20-rabatt-im-bundle-fur-1619eur-2884345?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-gutscheinfehler-peepo-pepe-kuscheltier-anhanger-gratis-dazu-statt-20-rabatt-im-bundle-fur-1619eur-2884345",
-   "title": "[Preisfehler / Gutscheinfehler ?] Peepo / Pepe Kuscheltier + Anhänger gratis dazu (statt 20% Rabatt im Bundle) für 16,19€",
-   "url": "https://www.mydealz.de/deals/preisfehler-gutscheinfehler-peepo-pepe-kuscheltier-anhanger-gratis-dazu-statt-20-rabatt-im-bundle-fur-1619eur-2884345?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-gutscheinfehler-peepo-pepe-kuscheltier-anhanger-gratis-dazu-statt-20-rabatt-im-bundle-fur-1619eur-2884345",
-   "outlink": null,
-   "merchant": "",
-   "amazon": false,
-   "price": 22.68,
-   "price_text": "22,68€",
-   "category": "Family & Kids",
-   "image": "https://static.mydealz.de/threads/raw/ks6dq/2884345_1/re/150x150/qt/55/2884345_1.jpg",
-   "published": "2026-11-27T21:08:23+00:00",
-   "source": "mydealz Preisfehler",
-   "notified": false
-  },
-  {
-   "id": "https://www.preisjaeger.at/deals/lenovo-thinkbook-plus-g7-auto-twist-luna-grey-core-ultra-x7-358h-32gb-ram-512gb-ssd-de-373614",
-   "title": "(Preisfehler?) Lenovo ThinkBook Plus G7 Auto Twist, Luna Grey, Core Ultra X7 358H, 32GB RAM, 512GB SSD, DE",
-   "url": "https://www.preisjaeger.at/deals/lenovo-thinkbook-plus-g7-auto-twist-luna-grey-core-ultra-x7-358h-32gb-ram-512gb-ssd-de-373614",
-   "outlink": null,
-   "merchant": "Lenovo",
-   "amazon": false,
-   "price": 999.0,
-   "price_text": "999€",
-   "category": "Elektronik",
-   "image": "https://static.preisjaeger.at/threads/raw/0sh30/373614_1/re/150x150/qt/55/373614_1.jpg",
-   "published": "2026-11-27T15:38:46+00:00",
-   "source": "Preisjäger Neu",
    "notified": false
   }
  ]
