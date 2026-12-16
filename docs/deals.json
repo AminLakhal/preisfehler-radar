@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-16T06:09:04.662167+00:00",
+ "updated": "2026-12-16T17:04:05.543324+00:00",
  "deals": [
+  {
+   "id": "https://www.mydealz.de/deals/zelesta-special-teddy-2-fur-1-preisfehler-2896447?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=zelesta-special-teddy-2-fur-1-preisfehler-2896447",
+   "title": "Zelesta Special Teddy Decke 2 für 1 Preisfehler / Größen Fehler",
+   "url": "https://www.mydealz.de/deals/zelesta-special-teddy-2-fur-1-preisfehler-2896447?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=zelesta-special-teddy-2-fur-1-preisfehler-2896447",
+   "outlink": null,
+   "merchant": "Zelesta.de",
+   "amazon": false,
+   "price": 79.95,
+   "price_text": "79,95€",
+   "category": "Home & Living",
+   "image": "https://static.mydealz.de/threads/raw/szegm/2896447_1/re/150x150/qt/55/2896447_1.jpg",
+   "published": "2026-12-16T10:15:28+00:00",
+   "source": "mydealz Preisfehler",
+   "notified": false
+  },
   {
    "id": "https://www.preisjaeger.at/deals/preisfehler-philips-50pqs908112-qled-fernseher-50-zoll-374484?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=preisfehler-philips-50pqs908112-qled-fernseher-50-zoll-374484",
    "title": "(Preisfehler?) Philips 50PQS9081/12 QLED-Fernseher, 50 Zoll",
@@ -329,36 +344,6 @@
    "image": "https://static.preisjaeger.at/threads/raw/iSUXY/373922_1/re/150x150/qt/55/373922_1.jpg",
    "published": "2026-12-03T13:52:48+00:00",
    "source": "Preisjäger Neu",
-   "notified": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/preisfehler-suncraft-senzo-finest-kochmesser-zb-04-21cm-spg-strix-made-in-japan-2887491",
-   "title": "[Preisfehler] Japanisches Kochmesser | 21cm",
-   "url": "https://www.mydealz.de/deals/preisfehler-suncraft-senzo-finest-kochmesser-zb-04-21cm-spg-strix-made-in-japan-2887491",
-   "outlink": null,
-   "merchant": "",
-   "amazon": false,
-   "price": 139.0,
-   "price_text": "139€",
-   "category": "Home & Living",
-   "image": "https://www.mydealz.de/assets/img/default-deal_ce491.svg",
-   "published": "2026-12-02T07:08:34+00:00",
-   "source": "mydealz Preisfehler",
-   "notified": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/preisfehler-suncraft-senzo-finest-kochmesser-zb-04-21cm-spg-strix-made-in-japan-2887491?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-suncraft-senzo-finest-kochmesser-zb-04-21cm-spg-strix-made-in-japan-2887491",
-   "title": "[Preisfehler] Japanisches Kochmesser | 21cm",
-   "url": "https://www.mydealz.de/deals/preisfehler-suncraft-senzo-finest-kochmesser-zb-04-21cm-spg-strix-made-in-japan-2887491?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-suncraft-senzo-finest-kochmesser-zb-04-21cm-spg-strix-made-in-japan-2887491",
-   "outlink": null,
-   "merchant": "Galaxus",
-   "amazon": false,
-   "price": 139.0,
-   "price_text": "139€",
-   "category": "Home & Living",
-   "image": "https://www.mydealz.de/assets/img/default-deal_ce491.svg",
-   "published": "2026-12-02T07:08:34+00:00",
-   "source": "mydealz Preisfehler",
    "notified": false
   }
  ]
