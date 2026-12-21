@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-21T05:27:31.295813+00:00",
+ "updated": "2026-12-21T13:23:30.346422+00:00",
  "deals": [
+  {
+   "id": "https://www.mydealz.de/deals/preisfehler-lidl-frische-ente-evtl-bundesweit-2899346?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-lidl-frische-ente-evtl-bundesweit-2899346",
+   "title": "Preisfehler, Lidl +, Frische Ente 2,3kg 3.99€, Bundesweit",
+   "url": "https://www.mydealz.de/deals/preisfehler-lidl-frische-ente-evtl-bundesweit-2899346?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=preisfehler-lidl-frische-ente-evtl-bundesweit-2899346",
+   "outlink": null,
+   "merchant": "Lidl",
+   "amazon": false,
+   "price": 3.99,
+   "price_text": "3,99€",
+   "category": "Lebensmittel & Haushalt",
+   "image": "https://static.mydealz.de/threads/raw/AwEQ9/2899346_1/re/150x150/qt/55/2899346_1.jpg",
+   "published": "2026-12-21T07:19:51+00:00",
+   "source": "mydealz Preisfehler",
+   "notified": false
+  },
   {
    "id": "https://www.mydealz.de/deals/ikea-strala-elektrischer-kerzenstander-holz-led-rot-2898593?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ikea-strala-elektrischer-kerzenstander-holz-led-rot-2898593",
    "title": "Ikea Stråla elektrischer Kerzenständer (Holz, LED, rot)",
