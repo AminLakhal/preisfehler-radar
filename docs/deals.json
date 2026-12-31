@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-31T08:40:05.610807+00:00",
+ "updated": "2026-12-31T16:43:59.590452+00:00",
  "deals": [
+  {
+   "id": "https://www.preisjaeger.at/deals/minis-forum-ms-s1-max-mini-workstation-ai-amd-ryzen-ai-max-395-16c32t-51-ghz-rdna-35-gpu-128-gb-uma-ram-2-tb-ssd-375124?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=minis-forum-ms-s1-max-mini-workstation-ai-amd-ryzen-ai-max-395-16c32t-51-ghz-rdna-35-gpu-128-gb-uma-ram-2-tb-ssd-375124",
+   "title": "MINIS FORUM MS-S1 Max Mini Workstation AI, AMD Ryzen AI Max+ 395 (16C/32T, 5,1 GHz), RDNA 3.5 GPU, 128 GB UMA RAM, 2 TB SSD",
+   "url": "https://www.preisjaeger.at/deals/minis-forum-ms-s1-max-mini-workstation-ai-amd-ryzen-ai-max-395-16c32t-51-ghz-rdna-35-gpu-128-gb-uma-ram-2-tb-ssd-375124?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=minis-forum-ms-s1-max-mini-workstation-ai-amd-ryzen-ai-max-395-16c32t-51-ghz-rdna-35-gpu-128-gb-uma-ram-2-tb-ssd-375124",
+   "outlink": null,
+   "merchant": "Amazon",
+   "amazon": true,
+   "price": 862.85,
+   "price_text": "2.862,85€",
+   "category": "Elektronik",
+   "image": "https://static.preisjaeger.at/threads/raw/hVoxf/375124_1/re/150x150/qt/55/375124_1.jpg",
+   "published": "2026-12-31T11:42:06+00:00",
+   "source": "Preisjäger Neu",
+   "notified": false
+  },
   {
    "id": "https://www.preisjaeger.at/deals/amazon-russell-hobbs-reisebugeleisen-um-890eur-375101?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=amazon-russell-hobbs-reisebugeleisen-um-890eur-375101",
    "title": "[Amazon] Russell Hobbs Reisebügeleisen um 8,90€",
@@ -313,21 +328,6 @@
    "category": "Gaming",
    "image": "https://static.mydealz.de/threads/raw/XOZSd/2897751_1/re/150x150/qt/55/2897751_1.jpg",
    "published": "2026-12-18T11:26:49+00:00",
-   "source": "mydealz Preisfehler",
-   "notified": false
-  },
-  {
-   "id": "https://www.mydealz.de/deals/expert-freudenstadt-preisfehler-hisense-116uxq-rgb-miniled-tv-116-zoll-293-cm-4k-uhd-hdr-smart-tv-dolby-atmos-rgb-miniled-165-hz-2897187?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=expert-freudenstadt-preisfehler-hisense-116uxq-rgb-miniled-tv-116-zoll-293-cm-4k-uhd-hdr-smart-tv-dolby-atmos-rgb-miniled-165-hz-2897187",
-   "title": "[Expert Freudenstadt] Preisfehler: HISENSE 116UXQ RGB MiniLED TV 116 Zoll (293 cm), 4K UHD, HDR, Smart TV, Dolby Atmos, RGB MiniLED, 165 Hz",
-   "url": "https://www.mydealz.de/deals/expert-freudenstadt-preisfehler-hisense-116uxq-rgb-miniled-tv-116-zoll-293-cm-4k-uhd-hdr-smart-tv-dolby-atmos-rgb-miniled-165-hz-2897187?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=expert-freudenstadt-preisfehler-hisense-116uxq-rgb-miniled-tv-116-zoll-293-cm-4k-uhd-hdr-smart-tv-dolby-atmos-rgb-miniled-165-hz-2897187",
-   "outlink": null,
-   "merchant": "expert",
-   "amazon": false,
-   "price": 448.0,
-   "price_text": "448€",
-   "category": "Elektronik",
-   "image": "https://static.mydealz.de/threads/raw/9eBQh/2897187_1/re/150x150/qt/55/2897187_1.jpg",
-   "published": "2026-12-17T14:23:30+00:00",
    "source": "mydealz Preisfehler",
    "notified": false
   }
