@@ -1,6 +1,36 @@
 {
- "updated": "2027-01-01T23:33:31.000260+00:00",
+ "updated": "2027-01-02T03:38:34.748920+00:00",
  "deals": [
+  {
+   "id": "https://www.mydealz.de/deals/wd-black-sn770-1tb-nvme-preisfehler-2905463?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=wd-black-sn770-1tb-nvme-preisfehler-2905463",
+   "title": "WD Black SN770 1TB NVMe (Preisfehler?)",
+   "url": "https://www.mydealz.de/deals/wd-black-sn770-1tb-nvme-preisfehler-2905463?utm_source=rss&utm_medium=rss&utm_campaign=group-preisfehler&utm_content=wd-black-sn770-1tb-nvme-preisfehler-2905463",
+   "outlink": null,
+   "merchant": "MediaMarkt",
+   "amazon": false,
+   "price": 81.72,
+   "price_text": "81,72€",
+   "category": "Elektronik",
+   "image": "https://static.mydealz.de/threads/raw/mIxBy/2905463_1/re/150x150/qt/55/2905463_1.jpg",
+   "published": "2027-01-02T02:14:51+00:00",
+   "source": "mydealz Preisfehler",
+   "notified": false
+  },
+  {
+   "id": "https://www.mydealz.de/deals/wd-black-sn770-1tb-nvme-preisfehler-2905463?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=wd-black-sn770-1tb-nvme-preisfehler-2905463",
+   "title": "WD Black SN770 1TB NVMe (Preisfehler?)",
+   "url": "https://www.mydealz.de/deals/wd-black-sn770-1tb-nvme-preisfehler-2905463?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=wd-black-sn770-1tb-nvme-preisfehler-2905463",
+   "outlink": null,
+   "merchant": "MediaMarkt",
+   "amazon": false,
+   "price": 81.72,
+   "price_text": "81,72€",
+   "category": "Elektronik",
+   "image": "https://static.mydealz.de/threads/raw/mIxBy/2905463_1/re/150x150/qt/55/2905463_1.jpg",
+   "published": "2027-01-02T02:14:51+00:00",
+   "source": "mydealz Neu",
+   "notified": false
+  },
   {
    "id": "https://www.preisjaeger.at/deals/sammel-deal-grafikkarten-stark-reduziert-bei-syswork-at-uber-den-mediamarkt-marketplace-nvidia-rtx-und-amd-rx-375149?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=sammel-deal-grafikkarten-stark-reduziert-bei-syswork-at-uber-den-mediamarkt-marketplace-nvidia-rtx-und-amd-rx-375149",
    "title": "(Sammel-Deal) Grafikkarten stark reduziert bei Syswork AT über den Mediamarkt-Marketplace (Nvidia RTX und AMD RX) (Preisfehler?)",
